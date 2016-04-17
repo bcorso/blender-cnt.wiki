@@ -13,17 +13,17 @@ Quick Start
   
   **File >> User Preferences >> Add-Ons >> install from file** (Make sure you **enable** it by checking the box).
 
-  ![Enable Blender-CNT addon](/images/addons.png)
+  ![Enable Blender-CNT addon](../images/addons.png)
 
 ## Usage
 
 To use the add-on: In **Object Mode** press the spacebar to bring up the search box. Search for **"cnt"**, and click on **Create CNT**.
 
-![Search for Blender-CNT addon](/images/find_cnt.png)
+![Search for Blender-CNT addon](../images/find_cnt.png)
 
 By default, this will render a (m=5, n=5) graphene sheet:
 
-![Graphene default operator](images/graphene_operator.png)
+![Graphene default operator](../images/graphene_operator.png)
 
 The **Create CNT** panel includes options to update the object in real-time:
 
@@ -36,19 +36,19 @@ The **Create CNT** panel includes options to update the object in real-time:
 
 For example, switching the type to **CNT** will immediately render the CNT on the screen.
 
-![CNT operator](images/cnt_operator.png)
+![CNT operator](../images/cnt_operator.png)
 
 The previous actions have been applied to a **single (m, n) cell** of the lattice. However, the lattice can be extended to include multiple cells by using an **array modifier**. The array modifiers are automatically setup during creation, and can be changed by going to the **Modifier** tab and increasing the **count**.
 
-![CNT array modifier](images/array.png)
+![CNT array modifier](../images/array.png)
 
 Finally, one has the ability to separately modify the atoms and bonds because they are created as separate objects. As an example, the atoms can be resized by clicking on the **atom** object and modifying the **scale** of the atom in the **Object** tab.
 
-![Atom resizing](images/atoms.png)
+![Atom resizing](../images/atoms.png)
 
 Likewise, the bonds can be resized by clicking on the **bonds** object and modifying the **depth** parameter in the **Data** tab.
 
-![Bond resizing](images/bonds.png)
+![Bond resizing](../images/bonds.png)
 
 License
 =======
